@@ -54,7 +54,7 @@ flowchart LR
 | | |
 |---:|---|
 | **82** | conversaciones de laboratorio con el agente |
-| **450** | pruebas automáticas en verde |
+| **+1,200** | verificaciones automáticas en las pruebas del sistema |
 | **156** | pantallas auditadas, cada una probada por rol |
 | **68** | migraciones de base de datos |
 
